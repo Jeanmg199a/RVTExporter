@@ -31,8 +31,8 @@ namespace RevitExporter
                 );
 
                 PushButton button = panel.AddItem(buttonData) as PushButton;
-            string icon32 = @"C:\RVT Exporter\Icono\mprExportToExcel_32x32.png";
-            string icon16 = @"C:\RVT Exporter\Icono\mprExportToExcel_16x16.png";
+            string icon32 = @"C:\RVTExporter\Icono\mprExportToExcel_32x32.png";
+            string icon16 = @"C:\RVTExporter\Icono\mprExportToExcel_16x16.png";
 
             button.LargeImage = new BitmapImage(new Uri(icon32));
             button.Image = new BitmapImage(new Uri(icon16));
