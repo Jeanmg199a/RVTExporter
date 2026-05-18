@@ -3,7 +3,7 @@
     <Platform Name="Any CPU" />
     <Platform Name="x64" />
   </Configurations>
-  <Project Path="RevitAddinv2/Revit Exporter.csproj">
+  <Project Path="RevitAddinv2/Revit Exporter.csproj" Id="77b67bd8-7c78-4652-95b7-811cebc93ed0">
     <Platform Solution="*|x64" Project="x64" />
   </Project>
 </Solution>
