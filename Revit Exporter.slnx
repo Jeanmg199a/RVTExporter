@@ -1,3 +1,9 @@
 <Solution>
-  <Project Path="ClassLibrary1/Revit Exporter.csproj" Id="77b67bd8-7c78-4652-95b7-811cebc93ed0" />
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="RevitAddinv2/Revit Exporter.csproj">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
 </Solution>
